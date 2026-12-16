@@ -40,7 +40,7 @@ function Footer() {
             {phone.href ? <a href={phone.href}>{phone.label}</a> : <span>Телефон · не подключён</span>}
           </div>
         </div>
-        <div className="footer-base"><span>© {new Date().getFullYear()} WEB STUDIO</span></div>
+        <div className="footer-base"><span suppressHydrationWarning>© {new Date().getFullYear()} WEB STUDIO</span></div>
       </div>
     </footer>
   )

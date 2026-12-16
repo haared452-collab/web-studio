@@ -51,7 +51,7 @@ export function Services() {
       <div className="shell services-layout">
         <header className="section-heading" data-reveal>
           <SectionIndex number="03">Услуги</SectionIndex>
-          <h2 id="services-title">Создаю сайты под задачи вашего бизнеса</h2>
+          <h2 id="services-title">Разработка сайтов и лендингов</h2>
           <ServicesArt />
         </header>
         <ol className="service-list">
