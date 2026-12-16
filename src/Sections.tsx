@@ -15,8 +15,8 @@ export function Portfolio() {
     <section className="section portfolio" id="works" aria-labelledby="works-title" tabIndex={-1}>
       <div className="shell">
         <header className="section-heading section-heading-split" data-reveal>
-          <div><SectionIndex number="02">Портфолио</SectionIndex><h2 id="works-title">Наши работы</h2></div>
-          <p>Демонстрационные концепции для трёх ниш. Посмотрите, как оформление, структура и мобильная версия меняются под задачи бизнеса.</p>
+          <div><SectionIndex number="02">Портфолио</SectionIndex><h2 id="works-title">Мои работы</h2></div>
+          <p>Демопроекты для трёх ниш. На них показываю, как дизайн, структура и мобильная версия меняются под задачи бизнеса.</p>
         </header>
         <div className="project-list">
           {projects.map((project, index) => (
@@ -51,7 +51,7 @@ export function Services() {
       <div className="shell services-layout">
         <header className="section-heading" data-reveal>
           <SectionIndex number="03">Услуги</SectionIndex>
-          <h2 id="services-title">Создаём сайты под задачи вашего бизнеса</h2>
+          <h2 id="services-title">Создаю сайты под задачи вашего бизнеса</h2>
           <ServicesArt />
         </header>
         <ol className="service-list">
@@ -72,7 +72,7 @@ export function Launch() {
     <section className="section launch" id="launch" aria-labelledby="launch-title">
       <div className="shell launch-panel">
         <div className="launch-intro" data-reveal>
-          <SectionIndex number="04">Весь запуск — на нас</SectionIndex>
+          <SectionIndex number="04">От идеи до запуска</SectionIndex>
           <h2 id="launch-title">{launch.headline[0]} <span>{launch.headline[1]}</span></h2>
           <p>{launch.description}</p>
           <LaunchArt />
@@ -123,7 +123,7 @@ export function Process() {
     <section className="section process" id="process" aria-labelledby="process-title">
       <div className="shell">
         <header className="section-heading" data-reveal>
-          <SectionIndex number="06">Этапы</SectionIndex><h2 id="process-title">Как мы работаем</h2>
+          <SectionIndex number="06">Этапы</SectionIndex><h2 id="process-title">Как я работаю</h2>
         </header>
         <ol className="process-line" data-reveal>
           {steps.map((step, index) => (
@@ -143,7 +143,7 @@ export function About() {
     <section className="section about" id="about" aria-labelledby="about-title" tabIndex={-1}>
       <div className="shell about-layout">
         <div className="about-copy" data-reveal>
-          <SectionIndex number="07">О студии</SectionIndex>
+          <SectionIndex number="07">Обо мне</SectionIndex>
           <h2 id="about-title">{about.headline}</h2>
           <p>{about.description}</p>
           <ul className="principles">{about.principles.map((principle) => <li key={principle}>{principle}</li>)}</ul>

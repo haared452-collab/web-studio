@@ -29,8 +29,8 @@ export function StudioMark() {
   )
 }
 
-export function Brand({ className = '' }: { className?: string }) {
-  return <a className={`wordmark ${className}`} href="#hero" aria-label="WEB STUDIO, к началу страницы"><StudioMark /><span>WEB<span>STUDIO</span></span></a>
+export function Brand({ className = '', name }: { className?: string; name?: string }) {
+  return <a className={`wordmark ${className}`} href="#hero" aria-label={`${name ?? 'WEB STUDIO'}, к началу страницы`}><StudioMark /><span>{name ?? <>WEB<span>STUDIO</span></>}</span></a>
 }
 
 const brandPaths = {

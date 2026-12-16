@@ -100,7 +100,7 @@ export default function App() {
       <header className="site-header" data-compact={compact}>
         <div className="header-surface">
           <div className="shell header-shell">
-            <Brand />
+            <Brand name="Артур" />
             <Navigation active={active} className="header-nav" />
             <button className="header-contact" onClick={openContact} aria-haspopup="dialog">Связаться<Icon name="up-right" /></button>
             <button className="menu-button" type="button" aria-label="Открыть меню" aria-haspopup="dialog" aria-controls="site-panel" aria-expanded={panel.kind === 'menu' && panel.open} onClick={(event) => openPanel('menu', event.currentTarget)}><Icon name="menu" /></button>
